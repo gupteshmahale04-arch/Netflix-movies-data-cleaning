@@ -10,7 +10,7 @@ Data analysts spend up to 80% of their time cleaning data. This project serves a
 
 Every processing section in the notebook follows a transparent pedagogical pattern:
 1. **Problem Found** — What anomaly or inconsistency was discovered.
-2. **Why is this a problem?** — The real-world impact on downstream business logic or statistical analytics.
+2. **Why is this a problem?** — The real-world impact on downstream  business logic or statistical analytics.
 3. **How can we solve it?** — The strategic plan before touching the code.
 4. **Code Implementation** — Clean, documented, and beginner-friendly Python solution.
 5. **Explanation** — Breakdown of what exactly happened under the hood.
@@ -104,5 +104,5 @@ If you want to regenerate `netflix_movies_clean.csv` from the raw file:
 python3 clean_data.py
 ```
 
-It expects the raw file at `netflix_movies_dirty.csv` in the same folder —
+It expects the raw file at `netflix_movies_dirty.csv` in the same folder  —
 update `RAW_PATH` at the top of the script if yours lives elsewhere.
