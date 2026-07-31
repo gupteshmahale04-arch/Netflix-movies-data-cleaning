@@ -6,11 +6,11 @@ A comprehensive, step-by-step Jupyter Notebook solution demonstrating real-world
 
 ## 📌  Project Overview
 
-Data analysts spend up to 80% of their time cleaning data. This project serves as a practical blueprint for identifying and systematically resolving common data quality issues found in production-level datasets. 
+Data analysts spend up to 80%  of their time cleaning data. This project serves as a practical blueprint for identifying and systematically resolving common data quality issues found in production-level datasets. 
 
 Every processing section in the notebook follows a transparent pedagogical pattern:
 1. **Problem Found** — What anomaly or inconsistency was discovered.
-2. **Why is this a problem?** — The real-world impact on downstream  business logic or statistical analytics.
+2. **Why is this a problem?** — The real-world  impact on downstream  business logic or statistical analytics.
 3. **How can we solve it?** — The strategic plan before touching the code.
 4. **Code Implementation** — Clean, documented, and beginner-friendly Python solution.
 5. **Explanation** — Breakdown of what exactly happened under the hood.
