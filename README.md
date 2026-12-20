@@ -80,7 +80,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Then open the local URL Streamlit prints (usually http://localhost:8501).
+Then open the local URL Streamlit prints (https://netflix-movies-data-cleaning-5utoawnp6vhejz624cwbh3.streamlit.app/).
 
 ## What's in the dashboard
 
