@@ -1,7 +1,5 @@
 import html
 from pathlib import Path
-import matplotlib.pyplot as plt
-
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
